@@ -4,6 +4,16 @@
     // Define flash cards data structure
     const flashCards = [
 
+        // Words from vergeten.jpg: Français - Néerlandais
+        //{ id: 714, question: "l'arbitre m", answer: "de scheidsrechter" },
+        //{ id: 715, question: "la source", answer: "de bron" },
+        //{ id: 716, question: "le concours", answer: "de wedstrijd" },
+        //{ id: 717, question: "accrocher", answer: "iets ophangen" },
+        //{ id: 718, question: "il est assis", answer: "hij zit" },
+        //{ id: 719, question: "s'asseoir", answer: "zitten" },
+        //{ id: 720, question: "être prêt(e) à", answer: "bereid zijn om te" },
+        //{ id: 721, question: "chercher (quelqu'un)", answer: "iemand ophalen" },
+
         // Start here with the words from chap2_ef.jpg and chap2_g.jpg
 
         //// Chapitre 2 E: Français - Néerlandais
